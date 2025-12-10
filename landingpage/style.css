@@ -1,0 +1,168 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#f9f4ef;
+    color:#222;
+}
+
+.header{
+    position:fixed;
+    width:100%;
+    top:0;
+    left:0;
+    padding:18px 8%;
+    background:#fff;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    z-index:1000;
+    box-shadow:0 2px 10px rgba(0,0,0,0.08);
+}
+
+.brand-logo{
+    font-size:1.7rem;
+    font-weight:800;
+    color:#6b4226;
+}
+
+.nav-list{
+    display:flex;
+    gap:1.7rem;
+    list-style:none;
+}
+
+.nav-list a{
+    font-size:1.1rem;
+    font-weight:500;
+    color:#333;
+    transition:0.3s;
+}
+
+.nav-list a.active,
+.nav-list a:hover{
+    color:#bc652c;
+}
+
+/* Menu Button */
+#menu-button{
+    display:none;
+    font-size:2.2rem;
+    cursor:pointer;
+}
+
+/* Sections */
+section{
+    padding:90px 8% 70px;
+}
+
+.home{
+    display:flex;
+    align-items:center;
+    gap:4rem;
+    min-height:100vh;
+}
+
+.home-content h1{
+    font-size:3rem;
+    color:#6b4226;
+}
+
+.home-img img{
+    width:360px;
+    animation:float 3s infinite ease-in-out;
+}
+
+@keyframes float{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-12px);}
+}
+
+.btn{
+    display:inline-block;
+    background:#bc652c;
+    color:#fff;
+    padding:12px 24px;
+    margin-top:18px;
+    border-radius:6px;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s ease;
+}
+.btn:hover{
+    background:#6b4226;
+}
+
+/* Cards */
+.menu-container{
+    display:flex;
+    gap:2rem;
+    justify-content:center;
+}
+
+.menu-card{
+    padding:20px;
+    background:#fff;
+    border-radius:12px;
+    text-align:center;
+    transition:0.3s;
+    width:250px;
+}
+.menu-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 5px 25px rgba(0,0,0,0.15);
+}
+
+.price{
+    font-size:1.3rem;
+    font-weight:700;
+    color:#bc652c;
+}
+
+/* Footer */
+.contact{
+    text-align:center;
+    background:#fff;
+    padding:35px;
+}
+
+.social-icons a i{
+    font-size:2rem;
+    margin:0 10px;
+    color:#6b4226;
+    transition:0.3s;
+}
+.social-icons a i:hover{
+    color:#bc652c;
+}
+
+/* Responsive */
+@media(max-width:768px){
+    #menu-button{
+        display:block;
+    }
+
+    .nav-list{
+        position:absolute;
+        top:100%;
+        right:-250px;
+        flex-direction:column;
+        background:#fff;
+        width:200px;
+        padding:15px;
+        transition:0.3s;
+    }
+    .nav-list.active{
+        right:8%;
+    }
+
+    .home{
+        flex-direction:column;
+        text-align:center;
+    }
+}
